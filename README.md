@@ -1,4 +1,4 @@
-## 👋 Hi, I’m Janki Gohil
+## 👋 Hello, I’m Janki Gohil
 
 ## 👀 About Me
 
